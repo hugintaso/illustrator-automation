@@ -108,7 +108,7 @@
                 throw new Error("Reopened output text mismatch");
         }
         report.push("Reopen structural check: PASS","Visual/manual acceptance: PENDING");
-        writeNew(new File(run.fsName+"/actual-report.txt"),report.join("\n")+"\n");
+        writeNew(new File(run.fsName+"/execution-report.txt"),report.join("\n")+"\n");
         var marker=new File(run.fsName+"/INCOMPLETE.txt");
         if(!marker.remove()) throw new Error("Could not clear INCOMPLETE marker");
         alert("Script checks passed; manual visual review still required.\n"+run.fsName);
