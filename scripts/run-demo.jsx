@@ -47,7 +47,7 @@
             try { font=app.textFonts.getByName(choices[j]); break; } catch(ignore) {}
         }
         if(!font) throw new Error("ArialMT or MyriadPro-Regular required. No fonts installed by this sample.");
-        var parent=Folder.selectDialog("Choose a personal LOCAL output folder (not a workplace/network folder)");
+        var parent=Folder.selectDialog("Choose a local output folder");
         if(!parent) return;
         if(/^\\\\|^\/\//.test(parent.fsName)) throw new Error("Network output folder prohibited");
         run=new Folder(parent.fsName+"/ILA15-"+new Date().getTime());
